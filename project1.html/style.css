@@ -1,0 +1,17 @@
+body{
+    background-color: beige;
+}
+
+.header{
+    text-align: center;
+    text-decoration: underline;
+}
+
+.bg{
+    background-color: rgb(193, 190, 233);
+    text-align: justify;
+}
+
+.table{
+    width: 600px;
+}

@@ -1,0 +1,9 @@
+.image{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    transition: all 1s linear 0s;
+}
+.image:hover{
+    transform: translateX(400px) rotate(360deg);
+}
