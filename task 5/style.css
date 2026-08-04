@@ -1,0 +1,42 @@
+.one{
+    color:#FCBB38;
+}
+.resume {
+    width: 100%;
+    background: #ffffff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+.resume .date {
+    display: inline-block;
+    color: #ffbd39;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.resume h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.resume .position {
+    display: block;
+    color: #666666;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.resume p {
+    color: #777777;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
